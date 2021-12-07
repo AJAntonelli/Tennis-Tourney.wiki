@@ -14,6 +14,9 @@ https://realpython.com/instance-class-and-static-methods-demystified/
 SOLID Principles in Python
 https://towardsdatascience.com/solid-coding-in-python-1281392a6a94
 
+Kanban vs. Scrum Methodologies
+https://www.atlassian.com/agile/kanban/kanban-vs-scrum
+
 Ideas:
 
 -menu driven so the user can select a data file
