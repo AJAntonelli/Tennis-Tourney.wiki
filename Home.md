@@ -17,3 +17,5 @@ https://towardsdatascience.com/solid-coding-in-python-1281392a6a94
 Ideas:
 
 -menu driven so the user can select a data file
+
+-Counting occurrences in a list: https://www.geeksforgeeks.org/python-count-occurrences-element-list/
